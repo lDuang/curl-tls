@@ -1,0 +1,19 @@
+# Binaries
+*.exe
+*.dll
+*.so
+*.dyld
+
+# Test binary
+*.test
+
+# Output binary
+/curl-tls
+/cfp
+/curl-tls.exe
+
+# Go workspace file
+go.work
+
+# Vendor directory
+vendor/
